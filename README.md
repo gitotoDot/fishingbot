@@ -23,4 +23,22 @@ Stanford TidyBot 기반의 낮은 본체·단순 4관절 팔·장난감 통을 �
 - [팀 차터](docs/charter.md)
 - [문제 정의 (Problem Definition)](docs/problem.md)
 - [요구사항 (Requirements)](docs/requirements.md)
+- [기능 분해](docs/functions.md)
+- [개념 설계](docs/concept.md)
+- [개발 환경](docs/env.md)
+- [산출물 현황](docs/register.md)
 - [구조 및 인터페이스 설계](docs/system-design.md)
+- [D07 장면 구성](docs/scene-configuration.md)
+
+## 원시 MuJoCo 시제품 동작
+
+MuJoCo 4.0.1과 NumPy가 설치된 Python 환경에서 저장소 루트 기준으로 실행한다.
+
+```powershell
+python assets\mujoco\run_pickup_demo.py
+python assets\mujoco\run_pickup_demo.py --view
+```
+
+시제품은 낚싯대의 시뮬레이션 좌표를 사용해 접근하고, 양쪽 집게 접촉을 확인한 뒤 파지 결합을 활성화한다.
+낚싯대 축을 약 60도 들어 올리고 차체를 좌우로 두 번 흔든다. 카메라 인식 제어가 아니며,
+반복 시험을 위해 낚싯대의 회전 감쇠와 파지 결합을 사용한다. 결과는 실제 파지나 안전성을 보증하지 않는다.
