@@ -7,8 +7,10 @@
 ## 개발 상태
 
 초기 개발 단계입니다.
-Stanford TidyBot 기반의 낮은 본체·단순 4관절 팔·장난감 통을 갖춘 MuJoCo 장면 XML을 구성했습니다.
-실행 방법과 장면 검사는 [D07 장면 실행 안내](docs/scene.md)를 참고하세요.
+이번 검토 범위는 MuJoCo에서 지정 장난감의 탐색·인식·접근·파지·유지, 파지 후 이동과 장애물 회피입니다.
+최신 설계 기준은 커스텀 3륜 본체·4축 로봇팔·평행 집게와 전후방 카메라 2대의 180° 어안 RGB·깊이 정보입니다.
+형상·초기 배치와 로컬에서 확인한 장면은 [D07 장면 구성표](docs/scene-configuration.md)를 참고하세요.
+이번 반영은 문서 개정이며, 장면·제어 코드의 변경은 별도로 반영합니다.
 
 ## 개발 계획
 
@@ -25,10 +27,11 @@ Stanford TidyBot 기반의 낮은 본체·단순 4관절 팔·장난감 통을 �
 - [요구사항 (Requirements)](docs/requirements.md)
 - [기능 분해](docs/functions.md)
 - [개념 설계](docs/concept.md)
-- [개발 환경](docs/env.md)
-- [산출물 현황](docs/register.md)
-- [구조 및 인터페이스 설계](docs/system-design.md)
+- [시스템 설계](docs/system-architecture.md)
+- [로봇 외형 및 내부 배치 기준안](docs/robot-concept.md)
 - [D07 장면 구성](docs/scene-configuration.md)
+
+개발 환경·산출물 현황·안전 개념 문서는 개정 대기 중입니다.
 
 ## 원시 MuJoCo 시제품 동작
 

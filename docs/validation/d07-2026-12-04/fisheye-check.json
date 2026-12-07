@@ -1,0 +1,38 @@
+{
+  "projection": "equidistant circular fisheye",
+  "horizontal_fov_deg": 180,
+  "vertical_fov_deg": 180,
+  "tilt_down_deg": 30,
+  "cubemap_face_size_px": 768,
+  "output_size_px": 768,
+  "native_fisheye": false,
+  "radial_distance_outside_circle": "NaN",
+  "projection_checks_passed": true,
+  "cameras": {
+    "base": {
+      "optical_center_m": [
+        0.305999988032517,
+        1.4161338698051949e-09,
+        0.214
+      ],
+      "min_radial_distance_m": 0.21389232575893402,
+      "depth_check": {
+        "floor_samples": 9,
+        "max_error_m": 0.00046108097650637836
+      }
+    },
+    "rear": {
+      "optical_center_m": [
+        -0.306000011967483,
+        -2.5231890099627647e-10,
+        0.214
+      ],
+      "min_radial_distance_m": 0.0765920951962471,
+      "depth_check": {
+        "floor_samples": 9,
+        "max_error_m": 0.00046108097650637836
+      }
+    }
+  },
+  "limits": "Ideal geometric projection; no real lens calibration, sensor noise or stereo depth. Body occlusion retained. Not an integrated avoidance controller."
+}
