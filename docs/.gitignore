@@ -1,10 +1,7 @@
-# Local reference files awaiting revision. Remove each rule when republishing.
-/archive/env.md
-/archive/register.md
-/archive/scene-configuration.v1.md
-/archive/scene.md
-/archive/scene.v1.md
-/archive/system-design.md
-/archive/system-design.v1.md
+# Revision backups and validation records are kept locally only.
+/archive/
+/validation/
+
+# Superseded scene images.
 /images/d07-camera.png
 /images/d07-overview.png
