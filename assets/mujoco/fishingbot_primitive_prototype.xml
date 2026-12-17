@@ -13,7 +13,7 @@
     <geom name="ground" type="plane" size="3 3 0.1" rgba="0.84 0.87 0.90 1"/>
 
     <!-- Independent cat teaser toy: 0.30 m rigid rod, 0.20 m pendulum line, 0.05 m ball. -->
-    <body name="cat_fishing_toy_set" pos="0.95 0 0.25">
+    <body name="cat_fishing_toy_set" pos="-0.95 0 0.25">
       <freejoint name="cat_fishing_toy_free"/>
       <!-- Mass split: handle and shaft 0.04 kg, line and teaser ball 0.06 kg. -->
       <inertial pos="0.15 0 0" mass="0.04" diaginertia="0.0000045 0.00030 0.00030"/>

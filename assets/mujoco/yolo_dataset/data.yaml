@@ -1,0 +1,6 @@
+path: "C:\\Users\\seongyong\\Projects\\fishingbot\\assets\\mujoco\\yolo_dataset"
+train: images/train
+val: images/val
+names:
+  0: teaser
+  1: handle

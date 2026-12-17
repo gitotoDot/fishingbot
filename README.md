@@ -23,15 +23,18 @@
 ## 프로젝트 문서
 
 - [팀 차터](docs/charter.md)
+- [산출물 등록부](docs/register.md)
 - [문제 정의 (Problem Definition)](docs/problem.md)
 - [요구사항 (Requirements)](docs/requirements.md)
 - [기능 분해](docs/functions.md)
 - [개념 설계](docs/concept.md)
 - [시스템 설계](docs/system-architecture.md)
+- [소프트웨어 구조서](docs/software.md)
+- [개발 환경 명세](docs/env.md)
 - [로봇 외형 및 내부 배치 기준안](docs/robot-concept.md)
 - [D07 장면 구성](docs/scene-configuration.md)
 
-개발 환경·산출물 현황·안전 개념 문서는 개정 대기 중입니다.
+안전 개념 문서는 개정 대기 중입니다.
 
 ## 원시 MuJoCo 시제품 동작
 
